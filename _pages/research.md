@@ -204,7 +204,7 @@ Representative work
 
 - M. Rowshan and E. Viterbo, *[Polar Codes: From Theory to Practice](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119911760)*, Hoboken, NJ, USA: Wiley–IEEE Press, 2025, ISBN 978-1-119-91173-9.
 - M. Rowshan and V.-F. Dragoi, *[The Algebra of Polar Codes: Partial Orders, Automorphisms, Weight Structures, and Applications](https://www.google.com.au/books/edition/The_Algebra_of_Polar_Codes_Partial_Order/9rip0QEACAAJ?hl=en)*, Hoboken, NJ, USA: Wiley–IEEE Press, 2027 (currently in the production stage).
-- M. Rowshan, *Understanding Quantum Computers: FOundations, Fault Tolerance, and Algorithms*, Hoboken, NJ, USA: Wiley–IEEE Press, 2028 (currently in the drafting stage).
+- M. Rowshan, *Understanding Quantum Computers: Foundations, Fault Tolerance, and Algorithms*, Hoboken, NJ, USA: Wiley–IEEE Press, 2028 (currently in the drafting stage).
 
 
 
