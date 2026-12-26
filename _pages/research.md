@@ -64,8 +64,8 @@ Using code structure to make fault-tolerant computation and hardware implementat
 Codes and protocols for moving and preserving quantum information across noisy, resource-constrained links rather than within a single device — distributed QEC over modular interconnects, goal-oriented quantum communication, codes suited to non-Markovian channels, and related directions.
 
 Representative work
-- M. Rowshan and S. Devitt, "Remote-Gate Verification in qLDPC Networks: Syndrome Fingerprints and Logical-Frame Recovery," *IEEE Networking Letters*, 2026.
-- M. Rowshan, "[Locality-Aware Quantum LDPC Codes Over Asymmetric Optical Links in Modular Architectures](https://ieeexplore.ieee.org/document/11737595)," *IEEE Networking Letters*, 2026, doi: 10.1109/LNET.2026.3743210.
+- M. Rowshan and S. Devitt, "[Remote-Gate Verification in qLDPC Networks: Syndrome Fingerprints and Logical-Frame Recovery](https://ieeexplore.ieee.org/document/11867003)," *IEEE Networking Letters*, 2026, doi: 10.1109/LNET.2026.3767930.
+- M. Rowshan, "[Locality-Aware Quantum LDPC Codes Over Asymmetric Optical Links in Modular Architectures](https://ieeexplore.ieee.org/document/11737595)," *IEEE Networking Letters*, vol. 8, pp. 447-450, 2026, doi: 10.1109/LNET.2026.3743210.
 
 
 ## B. Error Correction Codes for Communications Systems
